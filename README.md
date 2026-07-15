@@ -4,7 +4,7 @@
 - 🌱 I’m passionate about [bash](https://dev.to/search?q=bash), [ruby](https://dev.to/search?q=ruby) and [python](https://dev.to/search?q=python).
 - 🏆 I'm striving to increase my [GitHub stats rating](#🏆-my-stats) by contributing to [open source](https://opensource.com/resources/what-open-source).
 - ✨ I use AI as a practical platform-engineering tool, running local and hosted LLMs (Claude, Ollama, LM Studio) for scripting, troubleshooting, and self-initiated workflow automation like the n8n pipelines I built at Tesla, rather than as an ML or model builder..
-- ⚡ I have been playing video games since PONG came out, and I don't plan to stop.
+- ⚡ Video Games and 3D Printing fill my downtime. I sporadically blog in bluesky.
 
 <div align="center">
 
